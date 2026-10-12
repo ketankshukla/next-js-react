@@ -1,0 +1,48 @@
+{
+  "absent": [
+    "formatter configuration (tool defaults used)"
+  ],
+  "commit": "1652041190e7557cf106c2db20434fbf2774cae1",
+  "lint": {},
+  "recorded": "2026-10-12T07:56:03Z",
+  "roots": {
+    ".": {
+      "install": "pass",
+      "lockfile": "pass",
+      "malware": "pass",
+      "shape": "npm",
+      "tests": "no tests",
+      "vuln": "fail"
+    }
+  },
+  "run": {
+    "env": {
+      "CI": "true"
+    },
+    "step_limit_seconds": 1800
+  },
+  "schema": 1,
+  "steps": {
+    "format": "fail",
+    "lint": "pass",
+    "secrets": "pass"
+  },
+  "tools": {
+    "format": {
+      "node": {
+        "<standard>": "prettier 3.9.8 (standard)"
+      },
+      "python": "ruff 0.16.8 (standard)"
+    },
+    "lint": {
+      "node": {
+        ".": "eslint 9.39.4 (repository)",
+        "<standard>": "minimal configuration, standard 2.0.0-rc.2"
+      },
+      "python": "ruff 0.16.8 (standard)"
+    }
+  },
+  "unformatted": [
+    "src/app/page.tsx"
+  ]
+}
